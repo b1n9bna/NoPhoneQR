@@ -1,8 +1,6 @@
 module github.com/b1n9bna/nophoneqr
 
-go 1.21.5
-
-toolchain go1.22.5
+go 1.25.0
 
 require (
 	github.com/atotto/clipboard v0.1.4
@@ -26,6 +24,6 @@ require (
 	github.com/sergeymakinen/go-ico v1.0.0-beta.0 // indirect
 	github.com/tadvi/systray v0.0.0-20190226123456-11a2b8fa57af // indirect
 	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.18.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/xerrors v0.0.0-20200804184101-5ec99f83aff1 // indirect
 )
